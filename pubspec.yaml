@@ -1,0 +1,25 @@
+name: danivpn
+description: Premium Multi-Protocol VPN client with Speed Test, Ping Test and QR Scanner.
+version: 2.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1                 # مدیریت وضعیت (State Management)
+  shared_preferences: ^2.2.2       # ذخیره سرور انتخابی و تنظیمات
+  qr_code_scanner: ^1.0.1          # اسکنر بارکد برای کانفیگ‌های v2ray/v2box
+  flutter_svg: ^2.0.10
+  http: ^1.2.0                     # برای تست سرعت و دانلود پینگ
+  dart_ping: ^8.0.0                # تست پینگ دقیق سرورها
+  percent_indicator: ^4.2.3        # نمایش گرافیکی سرعت‌سنج
+  flutter_spinkit: ^5.2.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/flags/
